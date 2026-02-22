@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: rgba(150, 233, 249, 0.648);
+}
+header{
+    background: red;
+    padding: 0px 50px;
+    color: white;
+    display: flex;
+    align-items: center;  
+    gap: 60px;
+
+}
+header h1{
+    font-size: small;
+}
+.nav-icon{
+    display: flex;
+    gap: 20px;  
+}
+.nav-icon span{
+    display: grid;
+    justify-items: center;
+    font-size: small
+}
+.search{
+    background-color: white;
+    border-radius: 3px;
+    width: 350px;
+    height: 25px;
+    color: blue;
+   
+    padding: 3px 5px; 
+}
+.me{
+    display: grid;
+    justify-items: center;
+    font-size: 10px;
+    
+}
+.me img{
+    width: 30px;
+    border-radius: 30px;
+}
+.become{
+    background-color: white;
+    border-radius: 20px;
+    color:red;
+    align-items: center;
+    display: flex;
+    padding: 0px 20px;
+    height: 30px;
+    text-align: center;
+    font-size: small;
+}
+.left{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+main{
+    display: flex;
+    padding: 0px 30px;
+}
+.not{
+    width: 25%;
+}
+.hom{
+    width: 35%;
+
+}
+.end{
+    width: 35%;
+}
+.profile{
+    background-image: url(Screenshot\ 2025-12-16\ 112412.png);
+    position: relative;
+    margin-bottom: 45px;
+    margin-top: 10px;
+}
+
+.profile img{
+    width:50px;
+    height: 50px;
+    border-radius: 50%;  
+    border: 4px solid white;
+    box-sizing: -40px;  
+}
+.text h2{
+    text-align: center;
+}
+.text i{
+    color: rgb(100, 172, 240);
+    padding: 0px 150px;
+}
+.text p{
+    padding: 0 40px;
+    
+}
+.text h5{
+    color: rgb(97, 167, 241);
+    padding: 0px 100px;
+}
+.text hr{
+    color: antiquewhite;
+}
+.icon{
+    list-style: none;
+    padding: 0;
+    margin: 0px;
+}
+.icon i{
+    width: 10px;
+    color: rgb(27, 145, 243);
+    margin-right: 10px;  
+}
+.icon span{
+    
+    color: rgb(27, 145, 243);
+    font-weight: 2px;
+    justify-content: space-between;
+}
+.icon li span{
+    width: 10%;
+    
+}
+
+
+
+
